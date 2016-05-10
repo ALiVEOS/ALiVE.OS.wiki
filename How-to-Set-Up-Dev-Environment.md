@@ -27,7 +27,7 @@ C:\Users\%USERNAME%\Documents\Arma 3\missions\alive\utils\tools\ALIVE_map_p_driv
 
 Run these batch and command files in this order to make sure your developer setup is up to date and that you are able to convert the PBO's without the need for the "X" directory in the ARMA3 root folder.
 
-C:\Users\%USERNAME%\Documents\Arma 3\missions\x\alive\utils\tools\Arma3P.BETA.cmd
+C:\Users\%USERNAME%\Documents\Arma 3\missions\x\alive\utils\tools\Arma3P.cmd
 
 _Note: this may take a while... your A3 working files are being updated_
 
