@@ -1,5 +1,7 @@
 # Explaining how it fits together
 
+## Original vision for ALiVE
+
 ![](http://www.gliffy.com/go/publish/image/3858371/L.png)
 
 ## Top level directory
