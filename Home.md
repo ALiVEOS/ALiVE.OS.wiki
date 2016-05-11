@@ -1,5 +1,3 @@
-# Terms of Reference
-
 ## Background
 
 ALiVE is the successor to ArmA2's Multi Session Operations (MSO).  The aim is to create a dynamic, living environment in which the player can take part in persistent missions across multiple game sessions including server restarts (equivalent to MP save games).  It provides the flexibility to deploy on operations in various tactical situations with the minimum of input by the mission maker.  It also caters for different game types including TvT, Coop, small teams with AI or large milsim groups whilst also delivering the support assets required for long term ops, such as Offensive Support, Logistics and website data for Situation Reports and After Action Reviews.
