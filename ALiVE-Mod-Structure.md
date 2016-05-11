@@ -7,7 +7,7 @@
 ## Directory Structure
 ### Top level directory
 
-   *`addons` - All ALiVE module folders exist here and are compiled into individual pbo files.
+    *`addons` - All ALiVE module folders exist here and are compiled into individual pbo files.
 
 *`demo` - All demo missions that are unbinarised are placed here for users to access for reference
 
