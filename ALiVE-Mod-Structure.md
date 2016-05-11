@@ -4,15 +4,26 @@
 
 ![](http://www.gliffy.com/go/publish/image/3858371/L.png)
 
-## Top level directory
+## Directory Structure
+### Top level directory
 
-This is what displays the icons on the opening page. I'm using localised strings from stringtable.xml and  the logo. The "action" entry is used when you view Expansions under Options.
+addons - All ALiVE module folders exist here and are compiled into individual pbo files.
+
+demo - All demo missions that are unbinarised are placed here for users to access for reference
+
+images - Any images used for logos, icons, source files for UI assets and other logos
+
+optional - Optional ALiVE module folders exist here and are compiled into individual pbo files.
+
+releasenotes - Copies of the release notes for the Bohemia Interactive Forums
+
+utils - a set of script and tools used to validate, build or assist with ALiVE development
+
+mod.cpp - This is what displays the icons on the opening page. We're using localised strings from stringtable.xml and  the logo. The "action" entry is used when you view Expansions under Options.
 
 The *map_p_drive.cmd* is just a batch file because tools like Eliteness, need the *\x\alive\addons* directory at the root of a drive, and P: is the standard BIS drive letter.
 
-*images* directory are just source images while *utils* contains the documentation tools. This will hold the LintChecker and other build tools later.
-
-## Alive\Addons\main directory
+### Alive\Addons\main directory
 
 Ok, Alive\Addons\main - main is where all the common files live. Other directories will reference a lot of files in this directory to prevent duplication of config data and one source of truth. Thats why there is a lot of crap in the directory cause it should never be copied anywhere else. Things like common functions, CBA macros, common configurations for addons, etc.
 
