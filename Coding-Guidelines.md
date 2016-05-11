@@ -1,5 +1,3 @@
-# Coding Standards
-
 ## Documentation
 
 * Include a NaturalDocs formatted header in your functions
