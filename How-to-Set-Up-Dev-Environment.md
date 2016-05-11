@@ -27,8 +27,8 @@ This will allow you to start up the game, and modify files under `C:\Users\mynam
 `C:\Users\%USERNAME%\Documents\Arma 3\missions\x\alive.os\utils\tools\ALIVE_map_p_drive.cmd`
 
 * Clone the latest CBA:
-  *Source: `https://github.com/CBATeam/CBA_A3`
-  *Target: `C:\Users\%USERNAME%\Documents\Arma 3\missions\x` or `P:\x`
+  * Source: `https://github.com/CBATeam/CBA_A3`
+  * Target: `C:\Users\%USERNAME%\Documents\Arma 3\missions\x` or `P:\x`
 
 * Check `P:\x\` directory. The folders addons, optionals, etc. should then be found under `P:\x\cba_a3`
 
