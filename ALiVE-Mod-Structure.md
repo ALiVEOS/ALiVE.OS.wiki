@@ -7,21 +7,23 @@
 ## Directory Structure
 ### Top level directory
 
-addons - All ALiVE module folders exist here and are compiled into individual pbo files.
+*`addons` - All ALiVE module folders exist here and are compiled into individual pbo files.
 
-demo - All demo missions that are unbinarised are placed here for users to access for reference
+*`demo` - All demo missions that are unbinarised are placed here for users to access for reference
 
-images - Any images used for logos, icons, source files for UI assets and other logos
+*`images` - Any images used for logos, icons, source files for UI assets and other logos
 
-optional - Optional ALiVE module folders exist here and are compiled into individual pbo files.
+*`optional` - Optional ALiVE module folders exist here and are compiled into individual pbo files.
 
-releasenotes - Copies of the release notes for the Bohemia Interactive Forums
+*`releasenotes` - Copies of the release notes for the Bohemia Interactive Forums
 
-utils - a set of script and tools used to validate, build or assist with ALiVE development
+*`utils` - a set of script and tools used to validate, build or assist with ALiVE development. The *map_p_drive.cmd* is just a batch file because tools like Eliteness, need the *\x\alive\addons* directory at the root of a drive, and P: is the standard BIS drive letter.
 
-mod.cpp - This is what displays the icons on the opening page. We're using localised strings from stringtable.xml and  the logo. The "action" entry is used when you view Expansions under Options.
+*`alive_object_blacklist.txt` - This file keeps a list of object classes that should be ignored when indexing maps.
 
-The *map_p_drive.cmd* is just a batch file because tools like Eliteness, need the *\x\alive\addons* directory at the root of a drive, and P: is the standard BIS drive letter.
+*`ALiVEClient.DLL` - This extension provides map indexing functionality and more (futures - posting intel pictures to War Room from in-game).
+
+*`mod.cpp` - This is what displays the icons on the opening page. We're using localised strings from stringtable.xml and  the logo. The "action" entry is used when you view Expansions under Options.
 
 ### Alive\Addons\main directory
 
