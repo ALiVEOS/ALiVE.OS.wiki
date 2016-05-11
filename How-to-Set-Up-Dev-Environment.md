@@ -9,8 +9,8 @@ This will allow you to start up the game, and modify files under *C:\Users\mynam
 * Install the ArmA3 Tools on Steam (Library > Tools > Arma 3 Tools)
 
 * Clone the ALiVE repository using Github client or your favourite tool
-  *Source: `https://github.com/ALiVEOS/ALiVE.OS.git` (Be sure to select branch *master*)
-  *Target folder: `C:\Users\%USERNAME%\Documents\Arma 3\missions\x\alive` or `P:\x\alive` 
+  * Source: `https://github.com/ALiVEOS/ALiVE.OS.git` (Be sure to select branch *master*)
+  * Target folder: `C:\Users\%USERNAME%\Documents\Arma 3\missions\x\alive` or `P:\x\alive` 
   * **WARNING: GIT may try to name the target folder alive.os**
 
 * Create folder 'x\alive' in your ARMA 3 directory (you may need to run Command Prompt As Administrator to do this), eg:
