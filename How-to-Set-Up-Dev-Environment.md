@@ -1,6 +1,6 @@
 # Setting up the ALiVE Developer Environment
 
-This will allow you to start up the game, and modify files under *C:\Users\myname\Documents\Arma 3\missions\x\alive\addons* or *P:\x\alive\addons* and reflect the changes upon restarting only the mission (in editor), without having to restart the game and recreate the PBO's again everytime you change something in your files. Be aware that if you change main mod config files (like cfgVehicles.hpp, cfgFunctions.hpp, Eventhandler.hpp, stringtable.xml, ...) you still need to restart the game. If you add new files, you will need to rebuild your PBOs.
+This will allow you to start up the game, and modify files under `C:\Users\myname\Documents\Arma 3\missions\x\alive\addons` or `P:\x\alive\addons` and reflect the changes upon restarting only the mission (in editor), without having to restart the game and recreate the PBO's again everytime you change something in your files. Be aware that if you change main mod config files (like cfgVehicles.hpp, cfgFunctions.hpp, Eventhandler.hpp, stringtable.xml, ...) you still need to restart the game. If you add new files, you will need to rebuild your PBOs.
 
 *Note*: Why the extra 'x' root directory? See here `https://community.bistudio.com/wiki/CMA:DevelopmentSetup#Setup`
 
