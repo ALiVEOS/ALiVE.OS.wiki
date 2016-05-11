@@ -1,5 +1,7 @@
 # Explaining how it fits together
 
+![](http://www.gliffy.com/go/publish/image/3858371/L.png)
+
 ## Top level directory
 
 This is what displays the icons on the opening page. I'm using localised strings from stringtable.xml and  the logo. The "action" entry is used when you view Expansions under Options.
