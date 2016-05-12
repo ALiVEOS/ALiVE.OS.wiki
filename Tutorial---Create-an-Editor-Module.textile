@@ -7,11 +7,10 @@ where:
 # In *alive\addons\* create a new directory in the current format: *f_sys_modulename*
 # Create *config.cpp* file, with the following entries:
 <pre>#include "script_component.hpp"
-#include "\x\alive\addons\main\CfgPatches.hpp"
-#include "\x\alive\addons\main\CfgMods.hpp"
+#include "CfgPatches.hpp"
 #include "CfgVehicles.hpp"
-#include "CfgFunctions.hpp"</pre>
-Add/remove *CfgFunctions* as required.
+#include "CfgFunctions.hpp"
+#include "CfgHints.hpp"</pre>
 # Create *script_component.cpp* file, with the following:
 <pre>#define COMPONENT sys_modulename
 //#define DEBUG_MODE_FULL
