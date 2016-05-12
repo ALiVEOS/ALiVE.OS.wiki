@@ -77,7 +77,8 @@ class cfgFunctions {
 ## View - the component that controls the visual display for the player
 Example:<pre>
 *Model - no visual just reference data*
-- server side object only
+- server side object init
+- player side object init (wait for server?)
 *Controller - coordination*
 - regular server or player checks (use CBA PFH)
 *View - purely visual*
