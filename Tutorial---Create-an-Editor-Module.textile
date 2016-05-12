@@ -1,10 +1,9 @@
 # Create a new feature branch to push to GIT
-<pre>git checkout -b f_sys_modulename</pre>
+<pre>git checkout -b sys_modulename</pre>
 where:
-- f - feature
 - sys - the category (amb, civ, grp, mil, sup, sys, ui, x_) 
 - modulename - full name (try to avoid abbreviations and all lowercase)
-# In *alive\addons\* create a new directory in the current format: *f_sys_modulename*
+# In *alive\addons\* create a new directory in the current format: *sys_modulename*
 # Create *config.cpp* file, with the following entries:
 <pre>#include "script_component.hpp"
 #include "CfgPatches.hpp"
