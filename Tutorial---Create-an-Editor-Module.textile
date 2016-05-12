@@ -57,6 +57,7 @@ class cfgFunctions {
                 };
         };
 };</pre>
+For more information on creating an SQF class see "here":https://github.com/ALiVEOS/ALiVE.OS/wiki/Tutorial---Create-an-SQF-Object
 # Create your *StringTable.xml* to allow multiple languages
 @<Key ID="STR_ALIVE_REQUIRES_ALIVE">
 	<English>(ALiVE) Requires ALiVE</English>
