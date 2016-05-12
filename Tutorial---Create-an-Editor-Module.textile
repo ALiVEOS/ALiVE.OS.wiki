@@ -50,8 +50,8 @@ Modify the displayName, icon, picture and init lines with the correct stringtabl
 class cfgFunctions {
         class PREFIX {
                 class COMPONENT {
-                        file = "\x\alive\addons\sys_adminactions\functions";
-                        class main {
+                        file = "\x\alive\addons\sys_modulename\functions";
+                        class moduleName {
                                 description = "The main class";
                         };
                 };
@@ -78,11 +78,8 @@ class cfgFunctions {
 Example:<pre>
 *Model - no visual just reference data*
 - server side object only
-- ghosting enabled
-- teleport enabled
-- ACE spectator enabled
 *Controller - coordination*
-- frequent check if player is server admin
+- regular server or player checks (use CBA PFH)
 *View - purely visual*
 - initialise menu
 - frequent check to modify menu and display status</pre>
