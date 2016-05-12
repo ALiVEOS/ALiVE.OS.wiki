@@ -27,14 +27,21 @@ Modify the first line (sys_modulename) with the name of your module.
 # Add *CfgVehicles.hpp* to publish your module in the editor
 <pre>
 class CfgVehicles {
-	class Logic;
-	class ADDON : Logic {
-		displayName = "$STR_ALIVE_ADMIN_ACTIONS";
+        class ModuleAliveBase;
+        class ADDON : ModuleAliveBase
+        {
+                scope = 2;
+                displayName = "$STR_ALIVE_MODULE_NAME";
+                function = "ALIVE_fnc_moduleNameInit";
+                author = MODULE_AUTHOR;
+		functionPriority = xx;
+                isGlobal = 1;
 		icon = "x\alive\addons\sys_modulename\icon_sys_modulename.paa";
 		picture = "x\alive\addons\sys_modulename\icon_sys_modulename.paa";
+		displayName = "$STR_ALIVE_MODULE_NAME";
 		vehicleClass = "Modules";
-		class Eventhandlers {
-			init = "[player] call compile preprocessFile 'x\alive\addons\sys_modulename\main.sqf';";
+		class Arguments {
+			...
 		};
 	};
 };</pre>
