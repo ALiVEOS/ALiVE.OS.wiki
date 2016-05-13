@@ -4,7 +4,7 @@ This tutorial will allow you to start up the game, and modify files under 'P:\x\
 
 * Install the ArmA3 Tools on Steam (Library > Tools > Arma 3 Tools)
 
-* Set up a working Arma 3 P drive (Mikero's tools has a handy ArmA3P.cmd you can run to do this)
+* Set up a working Arma 3 P drive (Define an ArmAWork folder and map the P drive using _DevP.bat -mapDiskOnly_ - see _http://tom4897.info/blog/2014/06/arma-3-tools-p-drive-devp/_ for further info)
 
 _Note: this may take a while... your A3 working files are being updated_
 
