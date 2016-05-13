@@ -30,8 +30,8 @@ This tutorial will allow you to start up the game, and modify files under 'P:\x\
 * Clone the latest CBA:
   * Source: `https://github.com/CBATeam/CBA_A3`
   * Target: `P:\x`
-
-* Check `P:\x\` directory. The folders addons, optionals, etc. should then be found under `P:\x\cba_a3`
+  * Check `P:\x\` directory. The folders addons, optionals, etc. should then be found under `P:\x\cba`
+  * **WARNING: GIT may try to name the target folder cba_a3**
 
 * Then create the new PBO files:  `P:\x\alive\utils\tools\ALIVE_makepbo.bat`
 
