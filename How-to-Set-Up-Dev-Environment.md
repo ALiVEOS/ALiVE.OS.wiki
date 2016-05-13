@@ -16,8 +16,8 @@ _Note: this may take a while... your A3 working files are being updated_
 
 * Clone the ALiVE repository using Github client or your favourite tool
   * Source: `https://github.com/ALiVEOS/ALiVE.OS.git` (Be sure to select branch *master*)
-  * Target folder: `P:\x\alive` 
-     * **WARNING: GIT may try to name the target folder alive.os**
+  * Target folder: `P:\x\alive`
+     * **WARNING: GIT may try to name the target folder alive.os** Use _$ git clone git:https://github.com/ALiVEOS/ALiVE.OS.git alive_
 
 * Create folder 'x\alive' in your ARMA 3 directory (you may need to run Command Prompt As Administrator to do this), eg:
 
