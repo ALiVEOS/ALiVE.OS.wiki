@@ -4,9 +4,9 @@
 
 Read and follow these instructions very carefully!
 
-* ALiVE must be in `@ALiVE` in ArmA3 folder, typically `..\SteamApps\common\ArmA3\@ALiVE` (Warning: @ALiVE folder name is case sensitive!)
+* ALiVE must be in `@ALiVE` in ArmA3 game folder, typically `..\SteamApps\common\ArmA3\@ALiVE` (Warning: @ALiVE folder name is case sensitive!)
 * `ALiVEClient.dll` and `alive_objects_blacklist.txt` must be in the `@ALiVE` folder
-* The map addon you want to index must also be in `@mapname` in the ArmA3 folder, e.g. `..\SteamApps\common\ArmA3\@mapname`.
+* The map addon you want to index must also be in `@mapname` in the ArmA3 game folder, e.g. `..\SteamApps\common\ArmA3\@mapname`.
 * Acquire a copy of Mikero's Tools and check the version of [deWRP](https://github.com/ALiVEmod/alive/blob/develop/utils/tools/mikero/DeWrp.exe) (the version dated 09/08/2014 seems to work best). This requires [DePbo.dll](https://github.com/ALiVEmod/alive/blob/develop/utils/tools/mikero/DePbo.dll)
 * `DeWRP.exe` must be installed on Windows (i.e. have a dewrp.exe directory set in your PATH environment variable)
 * Make sure all .exe and .dll files are 'unblocked' in Windows (right-click, Properties)
