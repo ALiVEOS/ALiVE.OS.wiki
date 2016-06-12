@@ -10,7 +10,7 @@ Read and follow these instructions very carefully!
 * Acquire a copy of Mikero's Tools and check the version of [deWRP](https://github.com/ALiVEOS/ALiVE.OS/tree/master/utils/tools/mikero/DeWrp.exe) (the version dated 09/08/2014 seems to work best). This requires [DePbo.dll](https://github.com/ALiVEOS/ALiVE.OS/tree/master/utils/tools/mikero/DePbo.dll)
 * `DeWRP.exe` must be installed on Windows (i.e. have a dewrp.exe directory set in your PATH environment variable)
 * Make sure all .exe and .dll files are 'unblocked' in Windows (right-click, Properties)
-* Download the following `scripts` folder and copy to `C:\My Documents\Arma 3`
+* Download the following `scripts` folder and copy to `C:\My Documents\Arma 3` - http://alivemod.com/downloads/scripts.zip
 * Download Baretail and use it to monitor the ArmA3 rpt file as you run the scripts (`c:\users\username\appdata\local\ArmA 3\`)
 
 ## Index the Map!
