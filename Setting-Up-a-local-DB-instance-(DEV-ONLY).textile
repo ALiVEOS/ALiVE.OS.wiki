@@ -1,0 +1,49 @@
+h2. Setting up CouchDB for Development purposes ONLY 
+
+h3. Register your group and server on War Room
+# At the moment local access still requires an IP authorization to War Room.
+# From your "database" machine go to http://alivemod.com/api/authorise?&group=YOURGROUPTAG to check you are authorized.
+# Stats/AAR will not be recorded on War Room with local DB.
+
+h3. Download CouchDB 
+
+# Download latest (Old version: http://www.apache.org/dyn/closer.cgi?path=/couchdb/binary/win/1.5.0/setup-couchdb-1.5.0_R16B02.exe)
+# install with defaults
+
+h3. Download cURL
+
+# http://curl.haxx.se/download.html
+# Ensure curl is setup and available from the command line.
+
+h3. Download setup/sync script
+
+# See attached.
+
+h3. Customize the script
+
+# Change usernames and passwords for local preference. 
+
+h3. Run the script
+
+# Launch the bat file
+
+h3. Login to CouchDB and validate setup
+
+# Go to http://localhost:5984/_utils
+# login with the admin credentials in the script
+# Check that the databases exist
+# Go to the configuration page (option on far right) and check that httpd > allow_jsonp is set to true
+
+h3. Update your alive.cfg to use a local couchdb instance and new username/pwd
+
+# Add http://localhost:5984 to the end of your alive.cfg file
+# Replace your username and password with your admin username and password.
+# i.e. <pre>
+ JSON,username,password,TAG,http://localhost:5984
+</pre>
+# Ensure the username and password match the admin credentials you used in the script.
+
+h3. Relax!
+
+# Your couch is setup, time to sit back and relax.
+
