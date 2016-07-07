@@ -1,5 +1,7 @@
 h2. Setting up CouchDB for Development purposes ONLY 
 
+No support will be provided.
+
 h3. Register your group and server on War Room
 # At the moment local access still requires an IP authorization to War Room.
 # From your "database" machine go to http://alivemod.com/api/authorise?&group=YOURGROUPTAG to check you are authorized.
