@@ -20,7 +20,7 @@ h3. Download cURL
 # http://curl.haxx.se/download.html
 # Ensure curl is setup and available from the command line.
 
-h3. Download setup/sync script
+h3. Download setup/sync script - https://github.com/ALiVEOS/ALiVE.OS/blob/master/utils/tools/ALIVEDB_INSTALL.bat
 
 # See attached.
 
