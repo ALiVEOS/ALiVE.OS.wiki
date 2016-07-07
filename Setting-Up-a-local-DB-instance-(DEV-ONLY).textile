@@ -9,7 +9,7 @@ h3. Register your group and server on War Room
 
 h3. Download CouchDB 
 
-# Download latest (Old version: http://www.apache.org/dyn/closer.cgi?path=/couchdb/binary/win/1.5.0/setup-couchdb-1.5.0_R16B02.exe)
+# Download latest (https://dl.bintray.com/apache/couchdb/win/1.6.1/setup-couchdb-1.6.1_R16B02.exe)
 # install with defaults
 
 h3. Download cURL
