@@ -1,1 +1,0 @@
-For the sake of consistency and to avoid duplication, the guide for map indexing is at http://alivemod.com/wiki
