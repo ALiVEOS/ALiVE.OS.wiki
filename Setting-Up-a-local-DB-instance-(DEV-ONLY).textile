@@ -38,6 +38,17 @@ h3. Login to CouchDB and validate setup
 # login with the admin credentials in the script
 # Check that the databases exist
 # Go to the configuration page (option on far right) and check that httpd > allow_jsonp is set to true
+# Go to the sys_data database and add a document with the following:
+<pre>
+{
+    "_id": "config",
+    "On": "true",
+    "EventLevel": 5,
+    "PerfData": "true",
+    "EventData": "true",
+    "MissionData": "true",
+    "AAR": "true"
+}</pre>
 
 h3. Update your alive.cfg to use a local couchdb instance and new username/pwd
 
