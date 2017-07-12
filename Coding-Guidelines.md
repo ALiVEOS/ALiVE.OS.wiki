@@ -38,6 +38,7 @@
 * Move all initialisation code/messaging into the module directory
 * Avoid global variables - if you want to share a variable, use setVariable on a server side game logic as this allows for multiple instances of the same module.
 * Wherever possible use *stringtable.xml* files to facilitate language localisation in future.
+* `count` is for counting and `forEach` is traversing items in a collection.
 
 ## Rules of Thumb
 
