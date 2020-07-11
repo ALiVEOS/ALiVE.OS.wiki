@@ -22,7 +22,7 @@ This tutorial will allow you to start up the game, and modify files under 'P:\x\
 
 * Create folder 'x\alive' in your ARMA 3 directory (you may need to run Command Prompt As Administrator to do this), eg: `C:\Program Files (x86)\Steam\steamapps\common\Arma 3\x\alive\`
 
-* Create a symlink of the git clone addons folder inside _..\Arma 3\x\alive\_
+* Create a symlink of the git clone addons folder inside `..\Arma 3\x\alive\`
   * Tip: You can create Symlinks from the Windows menu by using a 3rd-party tools such as Link Shell Extension
 
   ` C:\Program Files (x86)\Steam\steamapps\common\Arma 3\x\alive>mklink /d addons "P:\x\alive\addons"`
