@@ -1,3 +1,3 @@
-* **[ALiVE Wiki](http://alivemod.com/wiki)**
+* **[ALiVE Wiki](http://alivewiki.com/)**
 * **[Dev Environment Setup](Dev-Enviro)**
 * **[Jenkins Nightly Builds](http://build.alivemod.com/)**
